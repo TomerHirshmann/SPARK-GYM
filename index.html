@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SPARK GYM - הסטודיו שבו אימונים ואוטומציות עובדים בשבילך. קביעת אימון ניסיון אוטומטית, מענה מיידי ללידים.">
+    <title>SPARK GYM - אימונים ואוטומציות שעובדים בשבילך</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">⚡ SPARK GYM</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#hero">ראשי</a>
+                <a href="#why">למה אוטומציות?</a>
+                <a href="#package">מה מקבלים?</a>
+                <a href="#experience">החוויה</a>
+                <a href="#contact">צור קשר</a>
+            </div>
+            <button class="cta-btn-nav" onclick="scrollToForm()">🔥 אימון ניסיון</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="spark-text">SPARK GYM</span><br>
+                    הסטודיו שבו אימונים ואוטומציות<br>
+                    עובדים בשבילך
+                </h1>
+                <p class="hero-subtitle">
+                    כל ליד חדש מקבל מענה מיידי, קביעת אימון ניסיון נעשית אוטומטית,<br>
+                    ואתם נשארים פנויים לדבר החשוב באמת – <strong>לאמן</strong>.
+                </p>
+                <p class="hero-description">
+                    בעולם שבו לקוחות מחפשים תשובה <span class="highlight">עכשיו</span>,
+                    מי שלא מגיב מהר – מפסיד.<br>
+                    <strong>אנחנו שמים לזה סוף.</strong>
+                </p>
+                <div class="hero-buttons">
+                    <button class="cta-btn-primary" onclick="scrollToForm()">🔥 אני רוצה אימון ניסיון</button>
+                    <button class="cta-btn-secondary" onclick="scrollToSection('package')">💡 ספרו לי עוד</button>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">זמינות מלאה</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">&lt; 60 שניות</div>
+                    <div class="stat-label">זמן תגובה ממוצע</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">שיעור המרה ללידים</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">0 ₪</div>
+                    <div class="stat-label">לידים שאבדו</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Automation Section -->
+    <section id="why" class="why-section">
+        <div class="container">
+            <h2 class="section-title">🎯 למה סטודיו צריך אוטומציות?</h2>
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">⚡</div>
+                    <h3>מתעניינים כותבים באמצע אימון</h3>
+                    <p>ואתה לא יכול לענות. עד שתסיים – הם כבר פנו למתחרה.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">⚡</div>
+                    <h3>לידים נעלמים</h3>
+                    <p>כי לא חזרתם תוך שעה. 80% מהלידים מחליטים תוך יום אחד.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">⚡</div>
+                    <h3>אנשים רוצים "תזכיר לי מחר"</h3>
+                    <p>ואתה שוכח. כל תזכורת שלא נשלחה = כסף שאבד.</p>
+                </div>
+            </div>
+
+            <div class="solution-box">
+                <h3>המערכת שלנו הופכת כל פנייה נכנסת למסלול סגור:</h3>
+                <div class="funnel">
+                    <div class="funnel-step">תגובה</div>
+                    <div class="funnel-arrow">→</div>
+                    <div class="funnel-step">סינון</div>
+                    <div class="funnel-arrow">→</div>
+                    <div class="funnel-step">תיאום</div>
+                    <div class="funnel-arrow">→</div>
+                    <div class="funnel-step">תזכורת</div>
+                    <div class="funnel-arrow">→</div>
+                    <div class="funnel-step highlight-step">הופכים למנוי</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Package Section -->
+    <section id="package" class="package-section">
+        <div class="container">
+            <h2 class="section-title">🧩 מה מקבלים ב־SPARK GYM AUTOMATION PACK?</h2>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-number">1</div>
+                    <div class="feature-icon">🟩</div>
+                    <h3>דף נחיתה ממותג</h3>
+                    <ul class="feature-list">
+                        <li>✓ עיצוב רספונסיבי נקי וחד</li>
+                        <li>✓ כותרות שמניעות לפעולה</li>
+                        <li>✓ טופס הרשמה מהיר לאימון ניסיון</li>
+                        <li>✓ סליידר תמונות מהסטודיו</li>
+                        <li>✓ עדויות מתאמנים אמיתיות</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card highlight">
+                    <div class="feature-number">2</div>
+                    <div class="feature-icon">🟩</div>
+                    <h3>בוט וואטסאפ חכם</h3>
+                    <ul class="feature-list">
+                        <li>✓ שולח "היי 💙 תודה שהתעניינת ב־SPARK GYM!"</li>
+                        <li>✓ שואל 2–3 שאלות סינון קצרות</li>
+                        <li>✓ מציע שעות לאימון ניסיון</li>
+                        <li>✓ שומר את כל המידע ב־CRM/שיטס</li>
+                        <li>✓ זמין 24/7 ללא הפסקות</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-number">3</div>
+                    <div class="feature-icon">🟩</div>
+                    <h3>פולואפ אוטומטי</h3>
+                    <ul class="feature-list">
+                        <li>⏰ 4 שעות: "רק מזכיר :) רוצה לקבוע אימון ניסיון?"</li>
+                        <li>⏰ 24 שעות: "המקומות להיום כמעט מלאים"</li>
+                        <li>⏰ 48 שעות: "רוצה שנשמור לך מקום למחר?"</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-number">4</div>
+                    <div class="feature-icon">🟩</div>
+                    <h3>ניהול מסודר של פניות</h3>
+                    <ul class="feature-list">
+                        <li>✓ איסוף לידים מפייסבוק/אינסטגרם/טפסים</li>
+                        <li>✓ תיוג אוטומטי לפי סוג פנייה</li>
+                        <li>✓ תזכורות למאמן לשיחות חמות</li>
+                        <li>✓ דשבורד ניהול פשוט וברור</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <h2 class="section-title">🎥 איך זה מרגיש מצד הלקוח?</h2>
+            <div class="journey">
+                <div class="journey-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>משאיר פרטים ב־3 שניות</h4>
+                        <p>טופס פשוט וקצר - שם, טלפון, מטרה</p>
+                    </div>
+                </div>
+                <div class="journey-arrow">↓</div>
+                <div class="journey-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>מקבל וואטסאפ מיד</h4>
+                        <p>"ברוך הבא! 💙 אני המערכת של SPARK GYM"</p>
+                    </div>
+                </div>
+                <div class="journey-arrow">↓</div>
+                <div class="journey-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>עובר שאלון קצר</h4>
+                        <p>2-3 שאלות לסינון ראשוני</p>
+                    </div>
+                </div>
+                <div class="journey-arrow">↓</div>
+                <div class="journey-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>בוחר שעה לאימון ניסיון</h4>
+                        <p>בוט מציע שעות פנויות במערכת</p>
+                    </div>
+                </div>
+                <div class="journey-arrow">↓</div>
+                <div class="journey-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h4>מקבל תזכורת לפני ההגעה</h4>
+                        <p>"היי! מחר ב־18:00 האימון שלך 🔥"</p>
+                    </div>
+                </div>
+                <div class="journey-arrow">↓</div>
+                <div class="journey-step highlight-journey">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h4>מגיע לסטודיו</h4>
+                        <p>כבר מרגיש שהוא "בתוך תהליך" ✨</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">💬 מה אומרים המתאמנים שלנו?</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"נרשמתי באמצע הלילה והבוט ענה לי מיד! בבוקר כבר היה לי אימון קבוע. שירות מעולה!"</p>
+                    <div class="testimonial-author">
+                        <strong>רועי כהן</strong>
+                        <span>מתאמן 6 חודשים</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"התהליך הכי קל שעברתי בחיים. לא צריך לחכות למענה, הכל אוטומטי וזורם. המאמנים מדהימים!"</p>
+                    <div class="testimonial-author">
+                        <strong>שירה לוי</strong>
+                        <span>מתאמנת שנה</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"אני אדם עסוק ואין לי זמן לחכות. כאן הכל מהיר, יעיל, ומקצועי. ממליץ בחום!"</p>
+                    <div class="testimonial-author">
+                        <strong>יוסי אברהם</strong>
+                        <span>מתאמן 3 חודשים</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="form-wrapper">
+                <h2 class="form-title">🔥 רוצה אימון ניסיון ב־SPARK GYM?</h2>
+                <p class="form-subtitle">השאירו פרטים ותקבלו תשובה מידית בוואטסאפ!</p>
+
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="fullName">שם מלא *</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="איך קוראים לך?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">טלפון *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="050-1234567" pattern="[0-9]{3}-?[0-9]{7}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="goal">מטרה *</label>
+                        <select id="goal" name="goal" required>
+                            <option value="">בחר/י מטרה...</option>
+                            <option value="weight-loss">ירידה במשקל</option>
+                            <option value="toning">התחטבות</option>
+                            <option value="strength">בניית כוח</option>
+                            <option value="health">בריאות כללית</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>שעות נוחות *</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="time" value="morning">
+                                <span>בוקר (6:00-12:00)</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="time" value="afternoon">
+                                <span>צהריים (12:00-17:00)</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="time" value="evening">
+                                <span>ערב (17:00-21:00)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        🔥 אני רוצה אימון ניסיון
+                    </button>
+
+                    <p class="form-notice">
+                        * בלחיצה על הכפתור, תקבלו הודעת וואטסאפ מיידית מהבוט החכם שלנו
+                    </p>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-icon">✓</div>
+                    <h3>תודה רבה! 💙</h3>
+                    <p>קיבלנו את הפרטים שלך.<br>תקבל/י הודעת וואטסאפ תוך דקה!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>⚡ SPARK GYM</h3>
+                    <p>הסטודיו שבו אימונים ואוטומציות עובדים בשבילך</p>
+                </div>
+                <div class="footer-links">
+                    <h4>קישורים מהירים</h4>
+                    <a href="#hero">ראשי</a>
+                    <a href="#why">למה אוטומציות?</a>
+                    <a href="#package">מה מקבלים?</a>
+                    <a href="#contact">צור קשר</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>צור קשר</h4>
+                    <p>📞 050-123-4567</p>
+                    <p>📧 info@sparkgym.co.il</p>
+                    <p>📍 תל אביב, ישראל</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SPARK GYM. All rights reserved. | Built with automation ⚡</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
